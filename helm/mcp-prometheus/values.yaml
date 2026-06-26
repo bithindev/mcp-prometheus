@@ -50,6 +50,7 @@ securityContext:
 service:
   type: ClusterIP
   port: 8080
+  appProtocol: ""
 
 ingress:
   enabled: false
